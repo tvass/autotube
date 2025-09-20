@@ -1,0 +1,12 @@
+# Autotube Configuration
+# Environment variables will override these values
+
+# RSS feed URL to parse (can be overridden via command line)
+rss_feed_url: "https://my.freshrss.org/self/hosted/feed.xml"
+
+# Download settings
+download:
+  output_directory: "./downloads"
+  interval: 250
+  max_videos: 5
+  auto_download: False
